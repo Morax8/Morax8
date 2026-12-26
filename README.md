@@ -28,13 +28,20 @@ My teammates and I explored these questions in four unpublished projects at UMN.
 - **Binance incident response (case study)** — How could a crypto exchange safely restore wallet operations after a breach? We used a TraderTraitor scenario to develop incident response and disaster recovery plans.
 
 <details open>
-<summary><strong>Tools I use</strong></summary>
+<summary><strong>Skills &amp; Tools</strong></summary>
 
-- **Web** — TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **Backend** — PHP, Laravel, Inertia.js, Node.js, Express, Socket.IO, MySQL
+- **E-commerce** — Shopify, Liquid, theme customization
+- **Frontend** — HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue.js, Tailwind CSS, Inertia.js
+- **Motion & 3D** — GSAP, Framer Motion, Three.js
+- **Backend & APIs** — PHP, Laravel, Node.js, Express, FastAPI, Flask, GraphQL
+- **Real-time** — Socket.IO, Laravel Reverb, Laravel Echo, Pusher
+- **Databases** — MySQL, MongoDB, SQLite
+- **ORM** — SQLAlchemy, Eloquent
 - **Mobile** — Kotlin, Jetpack Compose, React Native
-- **ML and data** — Python, scikit-learn, pandas, Flask, FastAPI
-- **Infrastructure** — Git, Docker, Vercel, Linux, VPS deployment
+- **AI & data** — Python, PyTorch, scikit-learn, XGBoost, NumPy, pandas, Gemini API
+- **Testing** — Jest, Pest, PHPStan, Larastan
+- **Security** — Kali Linux, WhatWeb, DIRB
+- **DevOps** — Git, Docker, Linux, VPS deployment, Vercel
 
 </details>
 
