@@ -12,7 +12,7 @@ I designed the competition backend, from campus sign-in and payment verification
 **[Blume](https://github.com/Morax8/Blume)** · React Native, FastAPI, Socket.IO<br>
 I worked across the mobile app and API to bring a 22-class skin image classifier to Android.
 
-**[S!GAP](https://github.com/Morax8/GH7)** · Kotlin, Jetpack Compose, Gemini<br>
+**[S!GAP](https://github.com/Morax8/SIGAP)** · Kotlin, Jetpack Compose, Gemini<br>
 A voice-first Android prototype that uses GPS to find a nearby hospital and start a hands-free call.
 
 **[BinarAksara](https://github.com/Morax8/BinarAksara)** · [Try it ↗](https://binar-aksara.vercel.app/)<br>
