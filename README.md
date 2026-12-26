@@ -27,7 +27,7 @@ My teammates and I explored these questions in four unpublished projects at UMN.
 - **JagaRepo** — How can small teams decide which dependencies to review first? We designed a web tool that checks packages against the OSV database and explains risk scores in plain Indonesian.
 - **Binance incident response (case study)** — How could a crypto exchange safely restore wallet operations after a breach? We used a TraderTraitor scenario to develop incident response and disaster recovery plans.
 
-<details>
+<details open>
 <summary><strong>Tools I use</strong></summary>
 
 - **Web** — TypeScript, JavaScript, React, Next.js, Tailwind CSS
@@ -38,7 +38,7 @@ My teammates and I explored these questions in four unpublished projects at UMN.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>More campus work and experience</strong></summary>
 
 - **PPIF UMN · 2025–2026** — Started on the frontend and later coordinated the website team for the Informatics orientation site and real-time quiz.
