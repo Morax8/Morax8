@@ -20,10 +20,12 @@ A reading tool for students with dyslexia, ADHD or low vision. Readers can adjus
 
 ## Research
 
-My teammates and I explored two questions in unpublished coursework at UMN.
+My teammates and I explored these questions in four unpublished projects at UMN.
 
 - **SKINDEX v3** — Can a model use both local textures and whole-image patterns? We combined ConvNeXt-Tiny and ViT-B/16 across 22 classes, reaching **89.46% validation accuracy** on 6,433 images.
 - **Phishing detection** — Can we spot phishing without opening a page? We compared seven models using URL text alone. A bidirectional GRU scored highest at **98.31% accuracy** in our experiments.
+- **JagaRepo** — How can small teams decide which dependencies to review first? We designed a web tool that checks packages against the OSV database and explains risk scores in plain Indonesian.
+- **Binance incident response (case study)** — How could a crypto exchange safely restore wallet operations after a breach? We used a TraderTraitor scenario to develop incident response and disaster recovery plans.
 
 <details>
 <summary><strong>Tools I use</strong></summary>
