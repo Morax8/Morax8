@@ -1,34 +1,49 @@
-# Hi, I'm Zian!
+![Aditya Zianur — Full-stack engineering and applied ML](./assets/zian.svg)
 
-Informatics Undergraduate Student at Universitas Multimedia Nusantara (UMN) | Class of 2028
-Passionate about Full-Stack Web Development and exploring Machine Learning
-Currently building real-time applications and researching website security
+[Portfolio](https://aditya-zianur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aditya-zianur/) · [Email](mailto:adityazianurrahman@gmail.com) · [Instagram](https://instagram.com/zian___z)
 
-## Tech Stack
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
-- **Backend & Databases:** PHP (Laravel), Node.js, Express.js, MySQL, Socket.io, Inertia.js
-- **AI & Data Science:** Python, scikit-learn, Pandas, Machine Learning, Deep Learning, Flask
-- **Infrastructure & Tools:** Git, VPS Deploy, Vercel, Kali Linux, Docker
-- **Mobile Apps Development:** Kotlin, React Native
+I'm **Zian**, an Informatics student at Universitas Multimedia Nusantara (class of 2028). As **Head of R&D at HMIF XVI UMN**, I lead a five-person team building software students use to register for competitions, join live quizzes and follow tournament brackets.
 
-## Current Involvements & Projects
-- **Head of Research & Development (R&D) @ HMIF XVI UMN** (Nov 2025 – Present) - Leading a technical team of 5 to design and develop digital solutions, owning the full product lifecycle of student-facing applications.
+## Selected work
 
-## Past Involvements & Projects
-- **Website Division Coordinator @ FUSE IGNITE 2026** (Jun 2026 – Sep 2026) - Architected the backend of HMIF's annual competition platform using Laravel 13, Inertia.js, and MySQL. Delivered 5-step registration, CAS SSO integration, live bracket with Challonge import. 215 tests at PHPStan max strictness.
-- **Website Division Coordinator @ PPIF UMN** (Jan 2026 – Oct 2026) - Developing the official study program introduction website in Next.js and a real-time Kahoot-like quiz with React, Express, and Socket.io.
-- **Website Division Coordinator @ INFORTA 2026** (Mar 2026 – May 2026) - Architected and deployed the event website and real-time quiz platform in under a month using Express.js and Socket.io. Conducted penetration testing and security audits.
-- **Supervisor @ Informatics Laboratory** (Apr 2025 – Apr 2026) - Managed leadership teams across Cyber Security, AI, and Digital Interaction labs; served as primary liaison with the Informatics Study Program.
-- **Website Division Coordinator @ BYTE UMN** (May 2025 – Nov 2025) - Led the web division building an event website in Laravel with real-time Pusher features.
-- **R&D Division Member @ HMIF UMN** (Nov 2024 – Nov 2025) - Developed and maintained organizational web applications; conducted technical research for quality improvements.
-- **Website Division Member @ PPIF 2025** (Mar 2025 – Aug 2025) - Built front-end features for the study program introduction site in Next.js, ensuring responsiveness and cross-browser compatibility.
-- **Web Developer Intern @ SMK STRADA** (Jul 2023 – Dec 2023) - Developed a company profile web app with a custom Laravel CMS and MySQL backend.
+**[FUSE IGNITE 2026 ↗](https://fuse.umn.ac.id/)** · Laravel, Inertia.js, MySQL<br>
+I designed the competition backend, from campus sign-in and payment verification to live brackets imported from Challonge. The test suite covers 215 cases.
 
-## Notable Projects
-- **S!GAP — AI Emergency Dispatcher** (Kotlin, Jetpack Compose, Express.js, Socket.io, Gemini AI) - Voice-first Android SOS app: AI dispatcher gives first-aid, auto-grabs GPS, finds nearest hospital, places call hands-free.
-- **Phishing Website Detection** (Python, Machine Learning, Deep Learning) - ML classifier leveraging URL lexical features to detect phishing sites using an ensemble-based approach.
+**[Blume](https://github.com/Morax8/Blume)** · React Native, FastAPI, Socket.IO<br>
+I worked across the mobile app and API to bring a 22-class skin image classifier to Android.
 
-## Let's Connect!
-- Email: adityazianurrahman@gmail.com
-- Instagram: [@zian___z](https://instagram.com/zian___z)
-- LinkedIn: [Aditya Zianur](https://www.linkedin.com/in/aditya-zianur/)
+**[S!GAP](https://github.com/Morax8/GH7)** · Kotlin, Jetpack Compose, Gemini<br>
+A voice-first Android prototype that uses GPS to find a nearby hospital and start a hands-free call.
+
+**[BinarAksara](https://github.com/Morax8/BinarAksara)** · [Try it ↗](https://binar-aksara.vercel.app/)<br>
+A reading tool for students with dyslexia, ADHD or low vision. Readers can adjust how text appears without sending it to a server.
+
+## Research
+
+My teammates and I explored two questions in unpublished coursework at UMN.
+
+- **SKINDEX v3** — Can a model use both local textures and whole-image patterns? We combined ConvNeXt-Tiny and ViT-B/16 across 22 classes, reaching **89.46% validation accuracy** on 6,433 images.
+- **Phishing detection** — Can we spot phishing without opening a page? We compared seven models using URL text alone. A bidirectional GRU scored highest at **98.31% accuracy** in our experiments.
+
+<details>
+<summary><strong>Tools I use</strong></summary>
+
+- **Web** — TypeScript, JavaScript, React, Next.js, Tailwind CSS
+- **Backend** — PHP, Laravel, Inertia.js, Node.js, Express, Socket.IO, MySQL
+- **Mobile** — Kotlin, Jetpack Compose, React Native
+- **ML and data** — Python, scikit-learn, pandas, Flask, FastAPI
+- **Infrastructure** — Git, Docker, Vercel, Linux, VPS deployment
+
+</details>
+
+<details>
+<summary><strong>More campus work and experience</strong></summary>
+
+- **PPIF UMN · 2025–2026** — Started on the frontend and later coordinated the website team for the Informatics orientation site and real-time quiz.
+- **INFORTA · 2026** — Coordinated the team that shipped an event site and a live quiz in under a month using Express and Socket.IO.
+- **Informatics Laboratory · 2025–2026** — Supervised the Cyber Security, AI and Digital Interaction labs and coordinated with the Informatics study program.
+- **BYTE UMN · 2025** — Led the web team building an event site with Laravel and Pusher.
+- **HMIF UMN · 2024–2025** — Maintained student organization web apps before taking the R&D lead role.
+- **SMK STRADA · 2023** — Built a school website and a custom CMS with Laravel and MySQL during my internship.
+
+</details>
