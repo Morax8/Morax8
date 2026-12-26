@@ -2,7 +2,7 @@
 
 [Portfolio](https://aditya-zianur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aditya-zianur/) · [Email](mailto:adityazianurrahman@gmail.com) · [Instagram](https://instagram.com/zian___z)
 
-I'm **Zian**, an Informatics student at Universitas Multimedia Nusantara (class of 2028). As **Head of R&D at HMIF XVI UMN**, I lead a five-person team building software students use to register for competitions, join live quizzes and follow tournament brackets.
+I'm **Zian**, an Informatics student at Universitas Multimedia Nusantara (class of 2028). I build real-time web apps and work on applied machine learning. I previously led **R&D at HMIF XVI UMN** and taught **Basic Web Programming** labs at UMN.
 
 ## Selected work
 
@@ -41,9 +41,11 @@ My teammates and I explored these questions in four unpublished projects at UMN.
 <details open>
 <summary><strong>More campus work and experience</strong></summary>
 
+- **Head of R&D, HMIF XVI UMN · Nov 2025 – Dec 2026** — Led a five-person team building tools for competition registration, live quizzes and tournament brackets.
+- **Teaching Assistant, Informatics Laboratory UMN · Aug 2026 – Dec 2026** — Taught weekly Basic Web Programming labs, graded assignments and helped students debug JavaScript and React projects.
 - **PPIF UMN · 2025–2026** — Started on the frontend and later coordinated the website team for the Informatics orientation site and real-time quiz.
 - **INFORTA · 2026** — Coordinated the team that shipped an event site and a live quiz in under a month using Express and Socket.IO.
-- **Informatics Laboratory · 2025–2026** — Supervised the Cyber Security, AI and Digital Interaction labs and coordinated with the Informatics study program.
+- **Lab Supervisor, Informatics Laboratory UMN · Apr 2025 – Apr 2026** — Supervised the Cyber Security, AI and Digital Interaction labs and coordinated with the Informatics study program.
 - **BYTE UMN · 2025** — Led the web team building an event site with Laravel and Pusher.
 - **HMIF UMN · 2024–2025** — Maintained student organization web apps before taking the R&D lead role.
 - **SMK STRADA · 2023** — Built a school website and a custom CMS with Laravel and MySQL during my internship.
